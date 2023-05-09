@@ -12,7 +12,7 @@ If you just want a very base and simple vehicle you could inherit directly from 
 
 ## Wheels
 
-To manage some settings you need to create the wheels asset, that determine the mesh of the wheel, the radius, suspensions, and a lot of other parameters you can configure as you desire.
+To manage some settings you need to create the wheels asset, which determine the mesh of the wheel, the radius, suspensions, and a lot of other parameters you can configure as you desire.
 
 This is the example of the asset for the rear wheels of the sedan.
 
@@ -38,6 +38,6 @@ It is possible to visualize it using `p.Vehicle.ShowCOM 1` as explained in the [
 
 The vehicles in my game sometimes have some BP code to control the emissive materials of the brake lights. 
 
-This is done by the Vehicle Template project too.
+This is inspired by the Vehicle Template project which does the same thing.
 
 ![Vehicle Lights BP Code](https://github.com/ScrappyCocco/UETrafficGame/blob/main/Images/Wiki/Vehicles_7.png)
