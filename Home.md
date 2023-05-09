@@ -5,8 +5,9 @@
 ## Vehicles
 
 * Useful Unreal Engine Vehicle Documentation
+  * [Vehicle Art Setup](https://docs.unrealengine.com/4.27/en-US/InteractiveExperiences/Vehicles/VehicleContentCreation/) - useful to check the 3D model;
   * [How to set up a Vehicle](https://docs.unrealengine.com/5.0/en-US/how-to-set-up-vehicles-in-unreal-engine/);
-  * [Setup a Chaos Vehicle](https://docs.unrealengine.com/4.27/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/HowToSetupChaosVehicles/);
+  * [Setup a Chaos Vehicle](https://docs.unrealengine.com/4.27/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/HowToSetupChaosVehicles/) - Chaos specific settings;
   * [Chaos Vehicle Debug](https://docs.unrealengine.com/4.26/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/ChaosVehicleDebugCommands/).
 
 * Vehicle configuration
