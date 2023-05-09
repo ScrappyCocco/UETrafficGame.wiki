@@ -11,8 +11,9 @@
   * [Chaos Vehicle Debug](https://docs.unrealengine.com/4.26/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/ChaosVehicleDebugCommands/).
 
 * Vehicle configuration
-  * Vehicle Assets (Mesh, Collisions, ...)
-  * Vehicle Movement Configuration
+  * [continuebreak.com - Model import in UE4](https://continuebreak.com/articles/setting-up-basic-vehicle-ue4-part-6/);
+  * Vehicle Assets (Mesh, Collisions, ...);
+  * Vehicle Movement Configuration.
 * How to take Vehicles to another project
 
 ## Levels
