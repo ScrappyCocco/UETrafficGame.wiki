@@ -34,6 +34,10 @@ An important thing for a Vehicle is the center of mass. By default this is proba
 
 It is possible to visualize it using `p.Vehicle.ShowCOM 1` as explained in the [Vehicle Debug Commands](https://docs.unrealengine.com/5.0/en-US/vehicle-debug-commands-in-unreal-engine/)-
 
+## Input
+
+The Vehicle Controller of my game is made in C++, but what it does it is exactly the same as the Vehicle Template, it read the input and sends it to the Vehicle Movement Component.
+
 ## Extra
 
 The vehicles in my game sometimes have some BP code to control the emissive materials of the brake lights. 
