@@ -1,0 +1,21 @@
+# Welcome to the Traffic Game wiki
+
+![Wiki home banner image](https://github.com/ScrappyCocco/UETrafficGame/blob/main/Images/Wiki/Home.png)
+
+## Vehicles
+
+* Useful Unreal Engine Vehicle Documentation
+  * [How to set up a Vehicle](https://docs.unrealengine.com/5.0/en-US/how-to-set-up-vehicles-in-unreal-engine/);
+  * [Setup a Chaos Vehicle](https://docs.unrealengine.com/4.27/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/HowToSetupChaosVehicles/);
+  * [Chaos Vehicle Debug](https://docs.unrealengine.com/4.26/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/ChaosVehicleDebugCommands/).
+
+* Vehicle configuration
+  * Vehicle Assets (Mesh, Collisions, ...)
+  * Vehicle Movement Configuration
+* How to take Vehicles to another project
+
+## Levels
+
+* How to edit or create levels
+  * Levels Data Tables and Actors
+
