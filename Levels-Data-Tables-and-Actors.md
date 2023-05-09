@@ -2,7 +2,7 @@
 
 ## List of possible levels
 
-In the Main Menu you can see a dropdown which let you pick a map between a few choices. This list is set in PlayableLevelsDataTableBP, which contains the name of the Map to display and the reference to the Level to actually load.
+In the MainMenu you can see a dropdown which let you pick a map between a few choices. This list is loaded from PlayableLevelsDataTableBP, which contains the name of the Map to display and the reference to the Level to load.
 
 ![Image of the level list data table](https://github.com/ScrappyCocco/UETrafficGame/blob/main/Images/Wiki/DataTable_LevelsList.png)
 
@@ -10,7 +10,7 @@ In the Main Menu you can see a dropdown which let you pick a map between a few c
 
 ### Level configuration
 
-The main settings for a Level are inside GameplayLevelsDataTableBP. This Data Table search a Row by Level Name when a Level is loaded. 
+The main settings for a Level are inside GameplayLevelsDataTableBP. This Data Table search a Row by LevelName when a Level is loaded. 
 
 It contains the reference to the level Data Table to use, some tags such as the vehicles idle spawn point, the UI to use for the rounds and other things.
 
@@ -37,16 +37,18 @@ The list of possible vehicles to use in the Gameplay Data Table is the VehiclesD
 
 ## Adding/Editing a map
 
-As you have read, adding a map it is pretty easy:
+As you have read, adding a map it is easy:
 1. Create a Level;
 1. Add it to PlayableLevelsDataTableBP and GameplayLevelsDataTableBP;
 1. Create its configuration.
 
 If you want to edit a map already present, you just need to change its level configuration data table, for example you can have a Sedan for every round.
 
+The Test Replay Level is the best example about how to create a simple level as it is a small map.
+
 ## Adding a Vehicle
 
-As you have read, adding a map it is pretty easy:
+As you have read, adding a map it is easy:
 1. You need to already have imported and configured a correctly working vehicle;
 1. Add it to VehiclesDataTable;
 1. Done! Set it as Vehicle for a round.
