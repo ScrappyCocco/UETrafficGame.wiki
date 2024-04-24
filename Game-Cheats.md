@@ -1,0 +1,1 @@
+For cheats see the documentated functions in [TrafficCheatManager.h](https://github.com/ScrappyCocco/UETrafficGame/blob/main/TrafficGame/Source/TrafficGame/Public/Cheats/TrafficCheatManager.h)
