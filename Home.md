@@ -21,3 +21,9 @@
 * How to edit or create levels
   * [Levels Data Tables and Actors](https://github.com/ScrappyCocco/UETrafficGame/wiki/Levels-Data-Tables-and-Actors)
 
+## Cheats
+
+* How to edit the gameplay in a Development or Test build
+  * [Cheats Link](https://github.com/ScrappyCocco/UETrafficGame/wiki/Game-Cheats)
+
+
